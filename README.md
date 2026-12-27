@@ -48,25 +48,3 @@ Full archive: [Repositories](https://github.com/darambae?tab=repositories) (`min
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="28" alt="git" />
 </div>
 
----
-
-## Stats & Connect
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=darambae&locale=en&layout=compact&card_width=320&langs_count=5&theme=merko&order=2" height="150" alt="languages graph" />
-  <img src="https://github-readme-stats.vercel.app/api?username=darambae&hide_title=false&show_icons=true&include_all_commits=true&count_private=true&theme=merko&locale=en&order=1" height="150" alt="stats graph" />
-</div>
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/darambae/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="22" alt="linkedin" />
-  </a>
-  <a href="mailto:baedaram11@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&color=D14836&logoColor=white&style=for-the-badge" height="22" alt="gmail" />
-  </a>
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darambae/darambae/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/darambae/darambae/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/darambae/darambae/output/github-snake.svg" />
-</picture>
