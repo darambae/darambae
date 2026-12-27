@@ -1,109 +1,72 @@
-# Hi, I'm Daram :airplane:🧳
+# Hi, I'm Daram ✈️
 
+**Junior DevOps & Full-Stack Engineer** · Azure, Bicep, CI/CD, .NET & React  
+Early contributor on **[Korben for people](https://www.korbenforpeople.com/)** (core platform behind a €10M funding round) · RNCP 6 Alternance at École 42 (until Apr 2027)
 
-I'm currently a student at École 42 Perpignan, passionate about problem-solving and mastering data management. I have been developing various projects while learning programming languages and technologies such as C, Shell, C++, Docker, and Python. Now, as I approach the completion of my studies before summer 2025, I'm excited to apply my skills to real-world projects.
-
-If you're curious about my academic journey and projects, feel free to explore them through the table below. And constructive feedbacks are always welcome!
-
----
-
-🇫🇷 Actuellement étudiante à École 42 Perpignan, je suis passionnée par la résolution de problèmes et la gestion des données. J'ai développé divers projets tout en apprenant des langages de programmation et des technologies tels que le C, le Shell, le C++, Docker et Python. Aujourd’hui, alors que j’approche de la fin de mes études, je suis impatiente de pouvoir utiliser mes compétences sur des projets du monde professionnel.
-
-Si vous êtes curieux des projets fait à l'école 42, n’hésitez pas à les explorer via le tableau ci-dessous. Les retours constructifs sont toujours les bienvenus !
+> EN: Building reliable Azure infrastructure, automated CI/CD, and full-stack services—balancing security, observability, and cost. Use AI mainly to accelerate learning, validating and optimizing all code manually before merging.  
+> FR: Ingénieure DevOps & Full-Stack en alternance (RNCP 6) : infrastructure Azure (Bicep), CI/CD et services .NET/React, avec validation manuelle systématique du code généré avec l'IA.  
+> KR: Azure 인프라(Bicep), CI/CD, .NET·React 기반 서비스를 다루는 주니어 DevOps/풀스택 엔지니어입니다. AI는 학습 가속에 활용하되 모든 코드는 직접 검증·최적화 후 반영합니다.
 
 ---
 
-🇰🇷 2025년 10월부터 프랑스 페르피냥에 위치한 에꼴 42에서 C 언어를 시작으로 Shell, C++, Docker, Python 등의 프로그래밍 언어와 기술을 익히며 다양한 프로젝트를 개발했습니다. 더 나은 코드와 프로젝트를 만들기 위해 끊임없이 배우고 있습니다. 
+## Highlights
+- **Cloud & IaC:** Multi-environment Azure deployments (Dev/Prod) with Bicep, centralized secrets, and Logic Apps + Log Analytics post-deploy alerts.
+- **Resilience & Observability:** Ingestion pipelines, custom exception handling integrated with Sentry for external vs. internal fault isolation, and PostHog telemetry.
+- **École 42 (RNCP 6 — Web & Mobile):** Common Core completed Jul 2025; Alternance highlights include **Inception of Things** (Kubernetes, ArgoCD), **Darkly** (security), and **React Native** apps.
 
- 혹시라도 제 프로젝트를 구경하시다가 부족한 부분이 발견되면 언제든 피드백 주세요!
+| Selected 42 Projects | Focus | Repo |
+| :--- | :--- | :--- |
+| **Inception of Things** | Kubernetes & ArgoCD GitOps | [Inception of things](https://github.com/darambae/inception-of-things-dabae) |
+| **Darkly** | Web security & vulnerability analysis | [Darkly](https://github.com/darambae/darkly) |
+| **Webserv** | HTTP server in C++ | [Webserv](https://github.com/darambae/Webserv) |
+| **Inception** | Dockerized service stack | [Inception](https://github.com/darambae/inception) |
 
-## 📌 Academic Projects:
+Full archive: [Repositories](https://github.com/darambae?tab=repositories) (`minishell`, `cub3D`, `Philosophers`, `CPP Modules`, `Libft`).
 
-| Project Name       | Description                     | Repository Link |
-|-------------------|--------------------------------|----------------|
-| **Webserv**      | HTTP server implementation     | [Webserv](https://github.com/darambae/Webserv) |
-| **CPP Modules**  | C++ foundational projects      | [CPP Modules](https://github.com/darambae/CPP) |
-| **Inception**    | Docker-based system architecture | [Inception](https://github.com/darambae/inception) |
-| **cub3d**        | Raycasting 3D game engine      | [cub3d](https://github.com/darambae/cub3D) |
-| **minishell**    | Building a basic shell        | [minishell](https://github.com/darambae/minishell) |
-| **Philosophers** | Concurrency and threading      | [Philosophers](https://github.com/darambae/philo) |
-| **FdF**          | 3D wireframe visualization     | [FdF](https://github.com/darambae/fdf) |
-| **push_swap**    | Sorting algorithm challenge    | [push_swap](https://github.com/darambae/push_swap) |
-| **pipex**        | Handling Unix pipes            | [pipex](https://github.com/darambae/pipex) |
-| **get_next_line** | Read a line from a file descriptor | [get_next_line](https://github.com/darambae/get_next_line) |
-| **ft_printf**    | Recreating printf function     | [ft_printf](https://github.com/darambae/ft_printf_no_bonus) |
-| **Libft**        | Custom C library               | [Libft](https://github.com/darambae/libft) |
+---
 
-***
-## Skills
-
-### Languages
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-</div>
-
-### Frameworks
+## Stack
+**Cloud & DevOps:** Azure · Bicep · GitHub Actions · Docker · Kubernetes · ArgoCD · Sentry · PostHog  
+**Backend & Data:** C# / .NET · PostgreSQL · Python · REST APIs  
+**Frontend & Systems:** React · TypeScript · C · C++ · Shell
 
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="25" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="25" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="25" alt="express logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="25" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="25" alt="mysql logo"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="28" alt="azure" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="28" alt="dotnet" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="28" alt="typescript" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="28" alt="react" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="28" alt="postgresql" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="28" alt="docker" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="28" alt="kubernetes" />
+  <img width="10" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="28" alt="git" />
 </div>
 
-### Tools
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="25" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="25" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="25" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="25" alt="git logo"  />
-</div>
-
-## My github stats 
+## Stats & Connect
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=darambae&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=merko&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://github-readme-stats.vercel.app/api?username=darambae&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=merko&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=darambae&locale=en&layout=compact&card_width=320&langs_count=5&theme=merko&order=2" height="150" alt="languages graph" />
+  <img src="https://github-readme-stats.vercel.app/api?username=darambae&hide_title=false&show_icons=true&include_all_commits=true&count_private=true&theme=merko&locale=en&order=1" height="150" alt="stats graph" />
 </div>
-
-
-## Connect with me 👉👈
 
 <div align="left">
   <a href="https://www.linkedin.com/in/darambae/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="linkedin logo"  />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="22" alt="linkedin" />
   </a>
-  <a href="baedaram90@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="gmail logo"  />
+  <a href="mailto:baedaram11@gmail.com">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&color=D14836&logoColor=white&style=for-the-badge" height="22" alt="gmail" />
   </a>
 </div>
-
-<br clear="both">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darambae/darambae/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/darambae/darambae/output/github-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/darambae/darambae/output/github-snake.svg" />
 </picture>
-
-
-
-
-###
