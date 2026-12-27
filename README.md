@@ -1,4 +1,4 @@
-# Hi, I'm Daram ✈️
+# Hi, I'm Daram
 
 **Junior DevOps & Full-Stack Engineer** · Azure, Bicep, CI/CD, .NET & React  
 Early contributor on **[Korben for people](https://www.korbenforpeople.com/)** (core platform behind a €10M funding round) · RNCP 6 Alternance at École 42 (until Apr 2027)
